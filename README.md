@@ -3,10 +3,6 @@
 
 <div align="center">
 
-<!-- PROFILE BANNER -->
-<img src="https://raw.githubusercontent.com/priya-mishra007/priya-mishra007/main/banner.png" width="100%" alt="Priya Mishra - Aspiring Software Developer"/>
-
-<br/>
 
 # Hey there, I'm Priya Mishra 👋
 
