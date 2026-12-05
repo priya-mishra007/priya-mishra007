@@ -72,21 +72,81 @@
 
 ## 📌 Featured Projects
 
-<div align="center">
+
+## 📌 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>📊 Student Placement Analysis</h3>
+
+End-to-end data analytics project to analyze student placement trends and insights.
+
+**Tech Stack:**
+- Python
+- SQL
+- Power BI
 
 <a href="https://github.com/priya-mishra007/Student-Placement-Analysis">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=priya-mishra007&repo=Student-Placement-Analysis&theme=rose_pine&hide_border=true" alt="Student Placement Analysis"/>
+<strong>View Project →</strong>
 </a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🏠 House Price Prediction</h3>
+
+Machine Learning-based application that predicts house prices using user input features.
+
+**Tech Stack:**
+- Python
+- Scikit-learn
+- Streamlit
 
 <a href="https://github.com/priya-mishra007/House_Price_Prediction">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=priya-mishra007&repo=House_Price_Prediction&theme=rose_pine&hide_border=true" alt="House Price Prediction"/>
+<strong>View Project →</strong>
 </a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>📚 Library Management System</h3>
+
+Java-based application to manage library operations using Object-Oriented Programming concepts.
+
+**Tech Stack:**
+- Java
+- OOP
 
 <a href="https://github.com/priya-mishra007/libraryManagementSystem">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=priya-mishra007&repo=libraryManagementSystem&theme=rose_pine&hide_border=true" alt="Library Management System"/>
+<strong>View Project →</strong>
 </a>
 
-</div>
+</td>
+
+<td width="50%" valign="top">
+
+<h3>💻 LeetCode Solutions</h3>
+
+A collection of Java solutions demonstrating problem-solving skills and Data Structures & Algorithms practice.
+
+**Tech Stack:**
+- Java
+- DSA
+- Mysql
+
+<a href="https://github.com/priya-mishra007/leetcode-solution">
+<strong>View Project →</strong>
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
