@@ -92,15 +92,16 @@
 
 ## 📊 GitHub Statistics
 
+
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=priya-mishra007&show_icons=true&theme=rose_pine&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=00000000" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=priya-mishra007&show_icons=true&theme=rose_pine&hide_border=true" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priya-mishra007&layout=compact&theme=rose_pine&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=00000000" alt="Most Used Languages"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=priya-mishra007&layout=compact&theme=rose_pine&hide_border=true" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=priya-mishra007&theme=rose-pine&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0" alt="GitHub Streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=priya-mishra007&theme=rose-pine&hide_border=true&ring=FF69B4&fire=EF93C4" alt="GitHub Streak"/>
 
 </div>
 
@@ -108,11 +109,13 @@
 
 ## 🌸 Contribution Activity
 
+
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=priya-mishra007&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=EF93C4&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=priya-mishra007&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
 
 </div>
+
 
 ---
 
