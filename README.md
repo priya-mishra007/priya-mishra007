@@ -70,8 +70,6 @@
 
 ---
 
-## 📌 Featured Projects
-
 
 ## 📌 Featured Projects
 
