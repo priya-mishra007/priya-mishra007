@@ -26,15 +26,15 @@
 <tr>
 <td width="65%" valign="middle">
 
-- 🎓 BCA Student | Graduating in 2027
-- 💻 Aspiring Software Developer
-- ☕ Interested in Java Development and Problem Solving
-- 📊 Exploring Data Analytics and Data Visualization
-- 🤖 Learning Artificial Intelligence and Machine Learning
-- 🌱 Currently improving my Java, Python, SQL and DSA skills
-- 🔨 Building practical projects and strengthening my technical knowledge
-- 🎯 Focused on continuous learning and professional growth
-- 💼 Open to internship and collaboration opportunities
+- BCA Student | Graduating in 2027
+- Aspiring Software Developer
+- Interested in Java Development and Problem Solving
+- Learning Data Analytics and Data Visualization
+- Exploring Artificial Intelligence and Machine Learning
+- Currently improving my Java, Python, SQL and DSA skills
+- Building practical projects and strengthening my technical knowledge
+- Focused on continuous learning and professional growth
+- Open to internship and collaboration opportunities
 
 **My Approach:** Learn • Build • Improve • Repeat 🚀
 
