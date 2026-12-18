@@ -92,6 +92,7 @@ End-to-end data analytics project to analyze student placement trends and insigh
 
 </td>
 
+
 <td width="50%" valign="top">
 
 <h3>🏠 House Price Prediction</h3>
@@ -110,9 +111,27 @@ Machine Learning-based application that predicts house prices using user input f
 </td>
 </tr>
 
+
 <tr>
 <td width="50%" valign="top">
 
+<h3>☕ Bean & Bloom Cafe</h3>
+
+A modern and responsive cafe website featuring an elegant design, interactive menu, contact form and dynamic backend functionality.
+
+**Tech Stack:**
+- Python
+- Django
+- HTML, CSS & JavaScript
+- SQLite
+
+<a href="https://github.com/priya-mishra007/bean-bloom">
+<strong>View Project →</strong>
+</a>
+
+</td>
+
+<td wigth="50%" valign="top">
 <h3>📚 Library Management System</h3>
 
 Java-based application to manage library operations using Object-Oriented Programming concepts.
@@ -126,7 +145,9 @@ Java-based application to manage library operations using Object-Oriented Progra
 </a>
 
 </td>
+</tr>
 
+<tr>
 <td width="50%" valign="top">
 
 <h3>💻 LeetCode Solutions</h3>
