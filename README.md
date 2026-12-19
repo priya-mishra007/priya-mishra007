@@ -245,12 +245,15 @@ Open to learning opportunities, internships and collaborations.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer" width="100%" alt="Pink Footer"/>
 
-### ✨ Thanks for Visiting My Profile! ✨
+  ### ✨ Thanks for Visiting My Profile! ✨
 
 **Keep Learning. Keep Building. Keep Growing.** 🌷
 
-<sub>Made with 💗 by Priya Mishra</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer" width="100%" alt="Pink Footer"/>
+
+
+
 
 </div>
